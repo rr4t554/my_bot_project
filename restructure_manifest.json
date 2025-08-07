@@ -1,0 +1,24 @@
+{
+  "input_zip": "/mnt/data/my_bot_project.zip",
+  "output_zip": "/mnt/data/my_bot_project_restructured.zip",
+  "root_detected": "/mnt/data/my_bot_project_unpacked/my_bot_project",
+  "moved_entries": [
+    "bot",
+    "config",
+    "database",
+    "locales",
+    "main.py",
+    "services",
+    "utils",
+    "__init__.py"
+  ],
+  "venv_removed": [
+    "venv"
+  ],
+  "created": [
+    ".gitignore",
+    ".env.example",
+    "src/my_bot/core/{config.py,logging_config.py,exceptions.py}",
+    "main.py (entry wrapper)"
+  ]
+}
